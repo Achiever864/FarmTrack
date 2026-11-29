@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /farms/
+Disallow: /create-org
+Disallow: /org/
+
+Sitemap: https://www.farmtrackhq.org/sitemap.xml
